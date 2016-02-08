@@ -10,13 +10,13 @@
 #Install packages
 Open julia and type in command line:
 
-
-    
-    Pkg.add("SkyCoords")
-    Pkg.add("PyPlot")
-    Pkg.build("SkyCoords")
-    Pkg.build("PyPlot")
-    Pkg.update()
+```julia
+    julia> Pkg.add("SkyCoords")
+    julia> Pkg.add("PyPlot")
+    julia> Pkg.build("SkyCoords")
+    julia> Pkg.build("PyPlot")
+    julia> Pkg.update()
+```
 
 #Install MPI
 * If you use some distribution based on Debian, use apt-get:
@@ -28,10 +28,10 @@ Open julia and type in command line:
 * If you use OSx download here: [MPI](https://www.open-mpi.org/software/ompi/v1.10/)
 * When you finish go julia and type:   
 
-    ```
-    Pkg.add("MPI")
-    Pkg.build("MPI")
-    Pkg.update()
+    ```julia
+    julia> Pkg.add("MPI")
+    julia> Pkg.build("MPI")
+    julia> Pkg.update()
     ```
 
 #IJulia
@@ -52,16 +52,16 @@ If you have python follow the next steps:
   2. Type julia
   3. In julia type: 
 
-    ```
-    Pkg.add("IJulia")
-    Pkg.update()
+    ```julia
+    julia> Pkg.add("IJulia")
+    julia> Pkg.update()
     ```
 * Launch julia and type in command line:
 
 
-    ```
-    julia>using IJulia
-    julia>notebook()
+    ```julia
+    julia> using IJulia
+    julia> notebook()
     ```
 ![Command line](http://i.imgur.com/fmX0JCB.png)
 
