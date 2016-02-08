@@ -20,7 +20,11 @@ Open julia and type:
  3. Pkg.update()
 
 #IJulia
-* Fisrt step install python [sudo apt-get python] if you have python follow the next steps
+Fisrt step install python [sudo apt-get install python]
+
+If you have python follow the next steps:
+
+
 * If you use some distribution based on Debian, use apt-get: sudo apt-get install ipython-notebook python-numpy python-scipy python-matplotlib ipython ipython-notebook python-pandas python-sympy python-nose
 *  If you use OSx launch anaconda
 * Follow next steps:
@@ -32,3 +36,10 @@ Open julia and type:
  1. julia>using IJulia
  2. julia>notebook()
  
+#Using Juliabox
+Run Julia from the Browser. No setup.
+Go to [Juliabox](https://www.juliabox.org/) and sign in with google account and follow the next steps:
+
+* Go to sync and paste in git repositories, click en + ![Juliabox](http://i.imgur.com/40JV4Rz.png)
+* Now you have our own folder named Cosmicrays ![Cosmicrays folder](http://i.imgur.com/NGn6FV1.png)
+* Open the folder and run the notebooks ![Notebooks](http://i.imgur.com/AJEqAA4.png)
