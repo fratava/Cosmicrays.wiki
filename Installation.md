@@ -70,6 +70,6 @@ If you have python follow the next steps:
 Run Julia from the Browser. No setup.
 Go to [Juliabox](https://www.juliabox.org/) and sign in with google account and follow the next steps:
 
-* Go to sync and paste in git repositories, click en + ![Juliabox](http://i.imgur.com/40JV4Rz.png)
+* Go to sync and paste in git repositories, click + ![Juliabox](http://i.imgur.com/40JV4Rz.png)
 * Now we have our own folder ![Cosmicrays folder](http://i.imgur.com/NGn6FV1.png)
 * Open and run the notebooks ![Notebooks](http://i.imgur.com/AJEqAA4.png)
