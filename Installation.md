@@ -64,6 +64,8 @@ If you have python follow the next steps:
     julia>notebook()
     ```
 ![Command line](http://i.imgur.com/fmX0JCB.png)
+
+* More information in [IJulia GitHub](https://github.com/JuliaLang/IJulia.jl)
 #Using Juliabox
 Run Julia from the Browser. No setup.
 Go to [Juliabox](https://www.juliabox.org/) and sign in with google account and follow the next steps:
